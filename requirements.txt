@@ -1,0 +1,12 @@
+nfl_data_py==0.3.3
+pandas==3.0.2
+numpy==2.4.0
+scikit-learn==1.8.0
+pyarrow==23.0.1
+matplotlib==3.10.8
+scipy==1.17.1
+joblib==1.5.3
+tqdm==4.67.3
+ipykernel==7.2.0
+jupyter_client==8.8.0
+jupyter_core==5.9.1

@@ -1,0 +1,11 @@
+rank,conditions,n_games,home_cover_pct,roi_per_100,n_conditions
+1,Home Is Underdog + Away Has Short Rest (≤6 days),102,39.2,-25.13,2
+2,Home Has Short Rest (≤6 days) + Both Teams Coming Off Cover,88,55.7,6.3,2
+3,Home Is Favorite + Home Failed To Cover Last Game,655,45.3,-13.43,2
+4,Home Has Short Rest (≤6 days) + Away Has Short Rest (≤6 days),166,45.8,-12.6,2
+5,Away Has Short Rest (≤6 days) + Home Failed To Cover Last Game,139,46.0,-12.1,2
+6,Home Is Favorite + Away Failed To Cover Last Game,728,46.4,-11.36,2
+7,Home Has Short Rest (≤6 days) + Home Failed To Cover Last Game,174,46.6,-11.13,2
+8,Home Is Favorite + Away Has Short Rest (≤6 days),188,53.2,1.55,2
+9,Away Has Short Rest (≤6 days) + Away Covered Last Game,145,46.9,-10.47,2
+10,Spread ≥ 7 Points + Both Teams Coming Off Cover,143,46.9,-10.55,2
